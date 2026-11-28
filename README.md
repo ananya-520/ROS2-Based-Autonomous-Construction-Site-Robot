@@ -13,4 +13,4 @@ Features
 
 Tech stack: ROS 2, Nav2, SLAM, TurtleBot3, Python, OpenCV, CNN
 
-This project is designed and developed in collaboration with **Muneeba Ismail** and created as a part of _ECTE477 - Programming Autonomous Systems_ Project Requirements under Computer and Autonomous Systems Engineering course in UOWD.
+This project is designed and developed in collaboration with **Muneeba Ismail** and **Rana Nagi** created as a part of _ECTE477 - Programming Autonomous Systems_ Project Requirements under Computer and Autonomous Systems Engineering course in UOWD.
